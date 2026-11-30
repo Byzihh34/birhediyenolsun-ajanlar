@@ -10,6 +10,7 @@ Bu klasör, işletmeniz için kurulan ajan ekibinin tanımlarını ve ortak bilg
 | `kreatif-instagram` | Paylaşım takvimi, metin ve konsept taslakları üretir |
 | `reklam-analiz` | Reklam performansını okur, neyin işe yaradığını ve neyin durdurulması gerektiğini söyler |
 | `siparis-urun` | Sipariş, stok ve ürün verisini izler, sorunları haber verir |
+| `site-analiz` | Web sitesini inceler, eksik ve hatalı yerleri bulur, çözüm önerir (değişiklik yapmaz) |
 
 Ajan tanımları `.claude/agents/` klasöründedir. Claude Code bu klasörü otomatik okur.
 
