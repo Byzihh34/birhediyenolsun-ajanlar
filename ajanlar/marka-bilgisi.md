@@ -1,21 +1,34 @@
 # Marka bilgisi
 
-Bu dosyayı doldurun. Ajanlar her işe başlamadan burayı okur. Boş alanlar ajanların tahmin etmesine yol açar, o yüzden mümkün olduğunca doldurun.
+Ajanlar her işe başlamadan bu dosyayı okur. Boş alanlar ajanların tahmin etmesine yol açar.
+
+Aşağıdaki bilgilerin büyük kısmı web sitesinin ana sayfasından ve sitemap'ten okundu (2026 itibarıyla). Sahibi tarafından doğrulanmayan maddeler "doğrulanacak" olarak işaretlidir.
 
 ## Marka
 - Marka adı: birhediyenolsun
-- Ne satıyor: 
-- Ana ürün kategorileri: 
-- Fiyat aralığı: 
-- Hedef kitle: 
-- Marka sesi (samimi, resmi, eğlenceli vb.): 
-- Kaçınılacak kelimeler veya konular: 
+- Ne satıyor: Fotoğraf ve özel mesajla kişiye özel duvar saati ve tablo tasarımları. Site kendini "Kişiye Özel Resimli Saatler ve Duvar Saati Tasarımları" olarak tanımlıyor.
+- Ana ürün kategorileri: Çok satanlar, yatay 5 resimli saatler, dikey saatler, kare saatler, yuvarlak saatler, tablolar, "Sizden Gelenler" (müşteri tasarımları).
+- Ürün sayısı (sitemap, yaklaşık): 183 ürün/tasarım sayfası. Dağılım: kare ~55, dikey ~48, yatay ~46, tablolar ~27, yuvarlak 7.
+- Fiyat aralığı (indirimli, ana sayfa): ₺1.250 – ₺1.499. Eski fiyatlar ₺2.500 – ₺2.998.
+- Öne çıkan özel gün tasarımları: Anneler Günü, Evlilik Yıldönümü, Öğretmenler Günü (sitemap'te görünüyor).
+- Hedef kitle: Doğum günü, evlilik yıldönümü, anneler günü gibi özel günler için hediye arayan kişiler (doğrulanacak).
+- Marka sesi: Duygusal, sıcak, hediye odaklı. Örnek ifadeler: "Kişiye özel hediyeler", "Sevdiklerinize özel, zarif bir tasarım.", "Her bakışta yeniden gülümseten anılar.", "Anılarınız daima bizimle."
+- Kaçınılacak kelimeler veya konular: Doğrulanacak.
+
+## Kampanya ve sipariş bilgileri (site metni, değişebilir)
+- Kayan bantta: "Tüm ürünlerde %50 indirim · 2. ürüne 250 ₺ indirim fırsatı".
+- E-posta ile tek kullanımlık %5 indirim kodu formu var.
+- Sipariş: "24 Saatte Hazırlayalım" ve "Türkiye'nin her yerine gönderilir" ifadeleri var.
+- Kargo ücreti, ödeme yöntemleri ve iade koşulları: Doğrulanacak (legal.html sayfasında olabilir, okunamadı).
 
 ## Kanallar
-- Instagram hesap adı: 
-- Web sitesi adresi: 
-- Reklam hesapları (Meta, Google vb.): 
-- Sipariş ve ürün verisinin yeri (platform, dosya veya API): 
+- Instagram hesap adı: @birhediyenolsunn (Instagram 429 hatası nedeniyle içerik henüz okunamadı)
+- Web sitesi adresi: https://www.birhediyenolsun.com
+- Facebook: https://www.facebook.com/birhediyenolsun
+- WhatsApp: https://wa.me/905515059080
+- Adres (sitede görünen): Modesa sanayi sitesi no 42, Selçuklu / Konya
+- Reklam hesapları (Meta, Google vb.): Doğrulanacak
+- Sipariş ve ürün verisinin yeri (platform, dosya veya API): Doğrulanacak. Ürün sayfaları product-preview.html?id=...&template=... yapısında, platformu henüz belirlenmedi.
 
 ## Onay kuralları
 - Rutin işler (taslak, rapor, analiz) ajan tarafından yapılır.
