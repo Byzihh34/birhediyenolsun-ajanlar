@@ -19,10 +19,12 @@ Aşağıdaki bilgilerin büyük kısmı web sitesinin ana sayfasından ve sitema
 - Kayan bantta: "Tüm ürünlerde %50 indirim · 2. ürüne 250 ₺ indirim fırsatı".
 - E-posta ile tek kullanımlık %5 indirim kodu formu var.
 - Sipariş: "24 Saatte Hazırlayalım" ve "Türkiye'nin her yerine gönderilir" ifadeleri var.
+- Instagram gönderilerinde tekrar eden vaatler: Ücretsiz ön izleme, onaylamadan üretim yok, 24 saatte kargoda, kapıda ödeme, web sitesinde 12 aya varan taksit, ileri tarihli sipariş imkânı, WhatsApp sipariş hattı (7/24).
+- Instagram'da "90 bin kişilik aile" ifadesi kullanılıyor (takipçi sayısı 90.472, 30 Kasım 2026 itibarıyla).
 - Kargo ücreti, ödeme yöntemleri ve iade koşulları: Doğrulanacak (legal.html sayfasında olabilir, okunamadı).
 
 ## Kanallar
-- Instagram hesap adı: @birhediyenolsunn (Instagram 429 hatası nedeniyle içerik henüz okunamadı)
+- Instagram hesap adı: @birhediyenolsunn (Supermetrics Instagram Insights ile bağlı, hesap ID 17841402360767558)
 - Web sitesi adresi: https://www.birhediyenolsun.com
 - Facebook: https://www.facebook.com/birhediyenolsun
 - WhatsApp: https://wa.me/905515059080
